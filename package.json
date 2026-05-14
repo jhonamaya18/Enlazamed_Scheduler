@@ -1,0 +1,16 @@
+{
+  "name": "enlazamed-scheduler",
+  "version": "1.0.0",
+  "description": "backend to schedule revisions of enlazamed plans's finish dates at 00:00 every day",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "author": "Jhon Amaya",
+  "license": "ISC",
+  "dependencies": {
+    "express": "^5.1.0",
+    "firebase-admin": "^13.4.0",
+    "nodemailer": "^7.0.5"
+  }
+}
